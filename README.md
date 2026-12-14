@@ -1,5 +1,5 @@
 # Netflix Movies & TV Shows — SQL Data Analysis (SQL Server)
-
+![Netflix SQL Project](logo.png)
 An end-to-end exploratory and analytical SQL project built in **Microsoft SQL Server (SSMS)** using the Netflix titles dataset.
 
 ## Key SQL Techniques Used
